@@ -48,6 +48,7 @@ public class CursoView {
                     break;
                 case 5:
                     System.out.println("Saindo...");
+                    continuar = false;
                     break;
                 default:
                     System.out.println("Informe um Opção Válida");
